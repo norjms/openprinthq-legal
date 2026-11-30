@@ -2,15 +2,15 @@
 
 The current text of the **OpenPrintHQ Installer License Agreement**, `installer-license.md`.
 
-The OpenPrintHQ installer reads the agreement from this repository, so the terms can change without a new
-installer release. A changed text binds a user only once they accept it: the installer shows the new version
-and asks for acceptance before it goes on.
+The OpenPrintHQ installer reads the agreement from this repository (`installer-license.md` on `main`, through
+raw.githubusercontent.com), so the terms can change without a new installer release. A changed text binds a user
+only once they accept it: the installer shows the new version and asks for acceptance before it goes on.
 
 Version 4 renames the product from ArtisanHub to OpenPrintHQ; its terms are otherwise those of version 3.
 Version 5 is version 4 without the note that it was a draft.
 
-The OpenPrintHQ hub (`norjms/openprinthq`) and farm (`norjms/openprinthq-farm`) are free software
-under the GNU AGPL-3.0; their own repositories hold their licenses.
+The OpenPrintHQ hub and farm (`norjms/openprinthq`, the farm in its `farm/` folder) are free software
+under the GNU AGPL-3.0; that repository holds their licenses.
 
 Copyright (C) 2026 James Norman. The files in this repository are licensed under the GNU AGPL-3.0
 (`LICENSE`). That licence covers this repository's text; it does not license the installer, whose terms are
