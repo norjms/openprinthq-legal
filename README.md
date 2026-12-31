@@ -8,6 +8,8 @@ only once they accept it: the installer shows the new version and asks for accep
 
 Version 4 renames the product from ArtisanHub to OpenPrintHQ; its terms are otherwise those of version 3.
 Version 5 is version 4 without the note that it was a draft.
+Version 6 says what the free installer may be used for: your own installation, and unpaid help for somebody on
+hardware they own. Payment and any service for others with it are reserved to its owner.
 
 The OpenPrintHQ hub and farm (`norjms/openprinthq`, the farm in its `farm/` folder) are free software
 under the GNU AGPL-3.0; that repository holds their licenses.
